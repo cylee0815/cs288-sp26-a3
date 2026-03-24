@@ -1,0 +1,13 @@
+#
+.env
+.claude/
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.vscode/
+
+legacy/
+data/raw.old/
+models/legacy/
+RAG_IMPLEMENTATION_STATUS.md
+DATA_ISSUES.md
